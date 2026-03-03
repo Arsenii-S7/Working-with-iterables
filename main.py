@@ -238,7 +238,7 @@ col1, col2, col3 = zip(*res4)
 
 a = [10,20,30,40]
 
-print(list(enumerate(a)))
+# print(list(enumerate(a)))
 
 
 # print(list(enumerate(a,1)))
@@ -268,6 +268,30 @@ d = {'a': 1, 'b':2}
 
 
 
+
+
+
+# Функция all/ any Python
+a = ['ddd', 'fff']
+# print(all(a)) #True
+
+a = ['ddd', '']
+# print(all(a)) #False
+
+
+b = ['ddd', 'fff', '', 'tttt', 'gg']
+# print(any(b))#True
+b = [1,2,3,0,5]
+# print(all(b))#False
+
+
+
+a = 100
+condition1 = a > 50
+condition2 = a % 2 == 0
+condition3 = a > 100
+print(all([condition1,condition2,condition3]))
+print(any((condition1,condition2,condition3)))
 
 
 
